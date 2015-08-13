@@ -1,0 +1,1 @@
+If you have any questions or propositions, contact [Roman](https://github.com/rrader) or [create issue on bugtracker](https://github.com/itkpi/itkpimail/issues).
