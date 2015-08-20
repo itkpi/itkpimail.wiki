@@ -18,7 +18,7 @@ Contact admin to get the **key**. It looks like b235ac2018fcd39197c75a58bad315cf
 | when_time     | Time in format HH:mm      | -        |
 | when_end      | Date in format YYYY-MM-DD | -        |
 | when_end_time | Time in format HH:mm      | -        |
-| registration  | URL                       | +        |
+| registration  | URL                       | -        |
 
 **Request**
 
