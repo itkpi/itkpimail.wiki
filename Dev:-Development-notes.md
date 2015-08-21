@@ -1,7 +1,2 @@
-### Getting started
-
-First, setup your development environment: [[How to setup environment|Dev: Setup environment]].
-
-### Front-end
-
-Full article: [[Front-end development|Dev: Front End Development Notes]]
+* Getting started: [[How to setup development environment|Dev: Setup environment]].
+* Front-end development, full article: [[Front-end development|Dev: Front End Development Notes]]
