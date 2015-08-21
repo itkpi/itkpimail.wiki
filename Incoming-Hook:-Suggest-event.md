@@ -26,7 +26,7 @@ Contact admin to get the **key**. It looks like b235ac2018fcd39197c75a58bad315cf
         "title": "Event title",
         "agenda": "<h1>Agenda</h1><ul><li>item 1</li><li>item 2</li></ul>",
         "social": "social information",
-        "level": "middle",
+        "level": "MIDDLE",
         "when": "2015-09-01",
         "when_time": "20:00",
         "image_url": "http://example.com/1.png"
