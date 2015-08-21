@@ -20,6 +20,15 @@ Contact admin to get the **key**. It looks like b235ac2018fcd39197c75a58bad315cf
 | when_end_time | Time in format HH:mm      | -        |
 | registration  | URL                       | -        |
 
+**Response**
+
+| Key           | Value                            |
+| ------------- | -------------------------------- |
+| status        | Operation status                 |
+| error         | Error description (if happened)  |
+
+#### Example
+
 **Request**
 
     {
