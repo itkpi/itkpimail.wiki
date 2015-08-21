@@ -1,7 +1,7 @@
 ## Events API
 
-* [[Retrieve events|Events: JSON API]] `GET /events/events.json`
+* [[Retrieve events|API: Retrieve Events]] `GET /events/events.json`
 
 ## Incoming hooks
 
-* [[Suggest event|Incoming Hook: Suggest event]] `POST http://it.kpi.pp.ua/hooks/incoming/<KEY>`
+* [[Suggest event|API: Suggest Event Incoming Hook]] `POST http://it.kpi.pp.ua/hooks/incoming/<KEY>`
