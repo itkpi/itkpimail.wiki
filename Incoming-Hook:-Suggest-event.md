@@ -12,7 +12,7 @@ Contact admin to get the **key**. It looks like b235ac2018fcd39197c75a58bad315cf
 | agenda        | Can contain HTML tags     | +        |
 | social        | Can contain HTML tags     | +        |
 | image_url     | URL                       | +        |
-| level         | trainee/junior/middle     | +        |
+| level         | TRAINEE/JUNIOR/MIDDLE     | +        |
 | place         |                           | -        |
 | when          | Date in format YYYY-MM-DD | +        |
 | when_time     | Time in format HH:mm      | -        |
