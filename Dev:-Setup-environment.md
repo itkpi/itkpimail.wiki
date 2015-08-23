@@ -9,7 +9,7 @@
  4. `# vagga run`
  5. Open `127.0.0.1:5000` in browser
 
-## Vaggrant (if you don't have Linux or have troubles setting Vagga up)
+## Vagrant (if you don't have Linux or have troubles setting Vagga up)
 #### Requirements
  - VirtualBox
 
